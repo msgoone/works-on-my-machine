@@ -1,0 +1,1 @@
+{"description":"One line excuse for the make.fun bounty: It Works on My Machine.","engines":{"node":">=22"},"license":"MIT","name":"it-works-on-my-machine-one-line-excuse","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
